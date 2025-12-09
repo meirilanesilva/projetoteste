@@ -1,11 +1,19 @@
-print("Olá,Seja bem Vindo(a)!")
+cargo = "visitante"
 
-nome = input("Digite seu nome: ")
-idade = input ("Digite sua idade: ")
-email = input ("Digite seu e-mail: ")
+status = True
 
-numero1 = 25
-numero2= 50
 
-resultado = numero1 + numero2
-print("Resultado é: ",resultado)
+if cargo == "administrador" and status:
+    print("Acesso Total ao Sistema.")
+elif cargo == "usuario" and status:
+    print("Acesso Limitado: Módulos de Manutenção.")
+elif cargo == "visitante" and status:
+    print("Acesso Somente Leitura.")
+else:
+    print("Acesso Negado")
+
+
+
+
+
+
